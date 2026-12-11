@@ -1,6 +1,6 @@
 module github.com/gamefabric/openapi
 
-go 1.26.11
+go 1.27.5
 
 require (
 	github.com/fatih/structtag v1.2.0
