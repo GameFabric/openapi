@@ -1,10 +1,10 @@
 module github.com/gamefabric/openapi
 
-go 1.27.5
+go 1.26.12
 
 require (
 	github.com/fatih/structtag v1.2.0
-	github.com/getkin/kin-openapi v0.153.0
+	github.com/getkin/kin-openapi v0.154.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/stretchr/testify v1.12.1
 )
